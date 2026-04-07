@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=SUIT:wght@400;500;700;800&display=swap" rel="stylesheet" />
-  <link href="/style.css" rel="stylesheet" />
+  <link href="./style.css" rel="stylesheet" />
 </head>
 <body>
   <div class="page-shell">
@@ -47,10 +47,18 @@
       </section>
 
       <section class="result-card hidden" id="resultCard" aria-live="polite">
-        <div class="result-badge" id="resultBadge"></div>
-        <p class="section-kicker">분석 완료</p>
-        <h2 id="resultName"></h2>
-        <p class="result-summary" id="resultSummary"></p>
+        <div class="result-hero">
+          <div class="result-copy-block">
+            <div class="result-badge" id="resultBadge"></div>
+            <p class="section-kicker">분석 완료</p>
+            <h2 id="resultName"></h2>
+            <p class="result-summary" id="resultSummary"></p>
+          </div>
+          <div class="result-image-wrap">
+            <img id="resultImage" alt="결과 포켓몬 이미지" />
+          </div>
+        </div>
+
         <div class="result-grid">
           <article>
             <h3>대표 성향</h3>
@@ -61,11 +69,26 @@
             <p id="resultMoment"></p>
           </article>
         </div>
-        <button class="retry-button" id="retryButton" type="button">다시 테스트하기</button>
+
+        <article class="deep-dive-card">
+          <h3>상세 해석</h3>
+          <p id="resultDetails"></p>
+        </article>
+
+        <article class="deep-dive-card accent-card">
+          <h3>이 유형을 더 잘 쓰는 방법</h3>
+          <p id="resultTips"></p>
+        </article>
+
+        <div class="result-actions">
+          <button class="share-button" id="shareButton" type="button">결과 공유하기</button>
+          <button class="retry-button" id="retryButton" type="button">다시 테스트하기</button>
+        </div>
+        <p class="share-status" id="shareStatus"></p>
       </section>
     </main>
   </div>
 
-  <script defer src="/main.js"></script>
+  <script defer src="./main.js"></script>
 </body>
 </html>
